@@ -86,25 +86,36 @@ Performance – Our website will be available to the user 99% of the time and it
 Security - Sensitive data like password will be encrypted. We will also have an authentication system where if the user enters wrong password or unregistered email, then invalid or unregistered message will be displayed.
 
 
-# ### **4.User story:**
+#  User story:
 ### VIEWERS’ #Done by AFIFA ALAMGIR
 
 We are going to create a website for video sharing. There are some important functions in our project. Two of them are dash function and rating function.
 User story for dash function and rating function
 
 Story #1: As a user, I want to enjoy a dish/food so that I can refresh my mind.
+
 Sub-story #1: As a user, I want to eat Indian foods.
+
 Sub-story #2: As a user, I want to search a open roof top restaurant.
+
 Story #2: As a user, I want to watch a movie so that I can get some entertain.
+
 Sub-story #1: As a user, I want to view an action movie.
+
 Sub-story #2: As a user, I want to watch a Hollywood movie.
 
 Story #3: As a user, I want to see the comments of the viewers.
+
 Sub-story #1: As a user, I want to see the comments of the people who are living in Dhaka.
+
 Sub-story #2: As a user, I want to comment so that new people will know about this website.
+
 Story #4: As a user, I want to see the rating of this website.
+
 Sub-story #1: As a user, I want to see the rating of young people so that I will know the services of this website.
+
 Sub-story #2: As a user, I want to rate this website.
+
 **Summary**
 _Dash Function_: It is the most important function of this website. Without this function we cannot even think about our website. In this function, the viewers will see the video. There will have many kinds of videos like songs, movies, dramas, dance etc. As our website is completely an entertaining website, so our purpose is to give people entertainment. Although people's attention is held by different things, because individuals have different preferences in entertainment. This website will be designed to be easy to navigate and frequently updated in order to keep users coming back for more information. We will make more engaging them by using dynamic content, such as videos, podcasts, slideshows, etc. People will also see all the details regarding a video like video type, published date, publisher’s name, runtime etc. We will create a recommended video list for them. It is not easy to create such kind of website but we will do our best to keep people entertained.
 _Rating and comment Function_: It is another most important feature of our website. People can comment here about the website and the content. This will be public. So, all the registered people will be able to show it. It will give people an idea about the quality of the website. People will also be able to send some opinion and instruction for developing our website. It will help us to expand our website a lot. We will see viewer’s opinion and it will inspire us to make our work even better. People will also be able to rate this website and it will also be public. For that reason, people who don’t want to comment they can also give their opinion here. In a word, people’s opinion is very important for a website to move forward. That’s why; we are adding this essential function here.
@@ -115,11 +126,15 @@ _Rating and comment Function_: It is another most important feature of our websi
 Our project is about Video gallery. Here owner and viewer both can sign up. Owner can upload and view videos, There are some important functions in our project. Two of them are registration and Video Upload.
 
 Story # 5: As a user, I want to log in and enter into the web page.
+
 Sub-Story # 1: As a user, I have to choose owner/viewer sign up.
+
 Sub-Story # 2: As a user, I want to log in with proper id and password.
 
 Story # 6: As a user, I want to upload the video.
+
 Sub-Story # 1: As a user, I want to upload that kind of videos which content is best. 
+
 Sub-Story # 2: As a user, I want to upload videos about my company/place.
 
 
@@ -136,11 +151,15 @@ They could press like or dislike button and say how the video quality and the se
 Our project is about Video gallery. Here owner can upload videos about their company/place. They can change, edit their posts, can replay on viewer’s comments. There are some important functions in our project.
 
 Story # 7: As a user, I want to give advertisement.
+
 Sub-Story # 1: As a user, I want to give details about my company and place.
 
 Story # 8: As a user, I want to edit all the videos and details which is uploaded.
+
 Sub-Story: As a user, I want to change older details and update which content is best.
+
 Story # 9: As a user, I want to replay viewer’s comments.
+
 Sub-story: for knowing viewers can add comments, owners have to answers those comments to clarify viewer’s questions or problems.  
 
 This is a video gallery based website, an open source system for sharing videos. Easily accessible because it's a website based system. It's free & copyrighted by the developers. An owner can sign up, create his or her profile and upload videos. There is also an option for the viewers whom can create account and view the videos following the categories. Here what we actually tried is to make the communication between social media and user. We will use MYSQL database PHP, HTML for front end and back end Development. For better responsive web server we will use bootstrap. CSS for better design JS for Scripting and PHP for Web development. Owner will have the power of modify and create content, upload videos; delete videos and can replay the viewer’s comment.
