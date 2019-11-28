@@ -1,28 +1,37 @@
-                     **# # Contents**
-	## **Introduction**
+
+        1. Introduction
 •	Purpose
+
 •	Intended audience
+
 •	Intended use
+
 •	Product scope
+
 •	Risk Definition 
 
-	## **Overall Description**
+      2. Overall Description
+
 •	User Classes and Characteristics 
+
 •	User needs
+
 •	Operation Environment
+
 •	Constraints
+
 •	Assumptions
 
-	## **Requirements**
+       3. Requirements
 •	Functional requirements
+
 •	Non-Functional requirements
 
-	## **User story**
-
-
+       4. User story
 
 
 1. **Introduction:**
+
 •       Purpose: This is a proposal of development of Video Gallery. This document contains high requirements, product vision and user stories, service provider stories, phase wise development outline and expectation. This document will remain as a living document to be shared online collaboration.
 
 •	Intended Audience: Admin will have access to SRS. Administrators/owner, who are responsible for the maintenance and managing the system, upload contents and any kind of technical developments are done by their consent. User can view owner posts, give reviews and comment on owner posts.
