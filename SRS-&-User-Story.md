@@ -1,23 +1,23 @@
-                     Contents
-	**Introduction**
+                     # Contents
+	## **Introduction**
 •	Purpose
 •	Intended audience
 •	Intended use
 •	Product scope
 •	Risk Definition 
 
-	**Overall Description**
+	## **Overall Description**
 •	User Classes and Characteristics 
 •	User needs
 •	Operation Environment
 •	Constraints
 •	Assumptions
 
-	**Requirements**
+	## **Requirements**
 •	Functional requirements
 •	Non-Functional requirements
 
-	**User story**
+	## **User story**
 
 
 
@@ -33,20 +33,6 @@
 User Classes and characteristics:
 Admin- Administrators who have to sign up and then can log in the web page and responsible for the maintenance and managing the system and any kind of technical development is done by their consent.
 General Users- They can register their account and log into the site. They can know about places through this web site, can add reviews and comments.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -85,8 +71,8 @@ Performance – Our website will be available to the user 99% of the time and it
 Security - Sensitive data like password will be encrypted. We will also have an authentication system where if the user enters wrong password or unregistered email, then invalid or unregistered message will be displayed.
 
 
-**4.User story:**
-VIEWERS’ #Done by AFIFA ALAMGIR
+### **4.User story:**
+### VIEWERS’ #Done by AFIFA ALAMGIR
 
 We are going to create a website for video sharing. There are some important functions in our project. Two of them are dash function and rating function.
 User story for dash function and rating function
@@ -104,13 +90,13 @@ Sub-story #2: As a user, I want to comment so that new people will know about th
 Story #4: As a user, I want to see the rating of this website.
 Sub-story #1: As a user, I want to see the rating of young people so that I will know the services of this website.
 Sub-story #2: As a user, I want to rate this website.
-# Summary
+### # Summary
 Dash Function: It is the most important function of this website. Without this function we cannot even think about our website. In this function, the viewers will see the video. There will have many kinds of videos like songs, movies, dramas, dance etc. As our website is completely an entertaining website, so our purpose is to give people entertainment. Although people's attention is held by different things, because individuals have different preferences in entertainment. This website will be designed to be easy to navigate and frequently updated in order to keep users coming back for more information. We will make more engaging them by using dynamic content, such as videos, podcasts, slideshows, etc. People will also see all the details regarding a video like video type, published date, publisher’s name, runtime etc. We will create a recommended video list for them. It is not easy to create such kind of website but we will do our best to keep people entertained.
 Rating and comment Function: It is another most important feature of our website. People can comment here about the website and the content. This will be public. So, all the registered people will be able to show it. It will give people an idea about the quality of the website. People will also be able to send some opinion and instruction for developing our website. It will help us to expand our website a lot. We will see viewer’s opinion and it will inspire us to make our work even better. People will also be able to rate this website and it will also be public. For that reason, people who don’t want to comment they can also give their opinion here. In a word, people’s opinion is very important for a website to move forward. That’s why; we are adding this essential function here.
 
 
-SIGN UP & UPLOAD VIDEO #DONE BY NUSRAT ZAHAN
-USER STORY
+### SIGN UP & UPLOAD VIDEO #DONE BY NUSRAT ZAHAN
+### USER STORY
 Our project is about Video gallery. Here owner and viewer both can sign up. Owner can upload and view videos, There are some important functions in our project. Two of them are registration and Video Upload.
 
 Story # 5: As a user, I want to log in and enter into the web page.
@@ -130,8 +116,8 @@ Here admins can upload their company/place’s videos. Customers will see the vi
 They could press like or dislike button and say how the video quality and the services was. They will also be able to share their opinion by doing comment. It will help to upgrade the video quality and the service. They can see that kind of video, which they want to see. Like: food, technology, beauty tips or fashion world etc. They can choose anything. They also can choose country. Like: Bangladesh, India, Pakistan, Pakistan, China, Korea, America etc.
 
 
-OWNER ACTIVITY #DONE BY ZUBAER RAHMAN
-USER STORY
+### OWNER ACTIVITY #DONE BY ZUBAER RAHMAN
+### USER STORY
 Our project is about Video gallery. Here owner can upload videos about their company/place. They can change, edit their posts, can replay on viewer’s comments. There are some important functions in our project.
 
 Story # 7: As a user, I want to give advertisement.
