@@ -1,4 +1,4 @@
-                     # Contents
+                     **# # Contents**
 	## **Introduction**
 •	Purpose
 •	Intended audience
@@ -23,22 +23,28 @@
 
 
 1. **Introduction:**
-•	Purpose: This is a proposal of development of Video Gallery. This document contains high requirements, product vision and user stories, service provider stories, phase wise development outline and expectation. This document will remain as a living document to be shared online collaboration.
+•       Purpose: This is a proposal of development of Video Gallery. This document contains high requirements, product vision and user stories, service provider stories, phase wise development outline and expectation. This document will remain as a living document to be shared online collaboration.
+
 •	Intended Audience: Admin will have access to SRS. Administrators/owner, who are responsible for the maintenance and managing the system, upload contents and any kind of technical developments are done by their consent. User can view owner posts, give reviews and comment on owner posts.
+
 •	Intended Use:  For owners, the main purpose of using this web site is they can post details about their companies, can share offers, items etc. Its kind off free of advertisings about a company. For Viewers, they can sign up the web site for free, can login, can view the posts of owners, can search their nearby places, also can comment of posts and can give reviews.
+
 •	Product scope: Administrators who are responsible for the maintenance and managing the system and any kind of technical development is done by their consent. Without User Sign Up no one will be able to access the application and mess up with it. It’s basically a free of advertisement type web sites where a user can view about any companies. Owners can post details with videos about their company and company products.
+
 •	Risk Definition:  A user can only view the posts, but they can’t order or book or make payments through the websites. 
+
 
 2. **Overall Description:**
 User Classes and characteristics:
-Admin- Administrators who have to sign up and then can log in the web page and responsible for the maintenance and managing the system and any kind of technical development is done by their consent.
-General Users- They can register their account and log into the site. They can know about places through this web site, can add reviews and comments.
+Admin: Administrators who have to sign up and then can log in the web page and responsible for the maintenance and managing the system and any kind of technical development is done by their consent.
 
-
+General Users: They can register their account and log into the site. They can know about places through this web site, can add reviews and comments.
 
 User Need: Viewer needs a web page where he/she can search for places nearby, he can get details about the places and can add comments to know more and also can give reviews.
+
 Constraints: we have two constrains. 1. We will not add booking/reservation and payment system for viewers. If they want that then they have to contact with the owner or company, web page will have options to add company details but web page will not be the communicator. 2. Owner can’t directly contact with viewers, they can just replay the comments.
-Operating Environment:  This system will use MySQL database. This database will                                                                  keep information about user accounts, service provider’s accounts and also Keep track   of the services.
+
+Operating Environment:  This system will use MySQL database. This database will keep information about user accounts, service provider’s accounts and also Keep track   of the services.                                                           
 
   
 
@@ -90,9 +96,9 @@ Sub-story #2: As a user, I want to comment so that new people will know about th
 Story #4: As a user, I want to see the rating of this website.
 Sub-story #1: As a user, I want to see the rating of young people so that I will know the services of this website.
 Sub-story #2: As a user, I want to rate this website.
-### # Summary
-Dash Function: It is the most important function of this website. Without this function we cannot even think about our website. In this function, the viewers will see the video. There will have many kinds of videos like songs, movies, dramas, dance etc. As our website is completely an entertaining website, so our purpose is to give people entertainment. Although people's attention is held by different things, because individuals have different preferences in entertainment. This website will be designed to be easy to navigate and frequently updated in order to keep users coming back for more information. We will make more engaging them by using dynamic content, such as videos, podcasts, slideshows, etc. People will also see all the details regarding a video like video type, published date, publisher’s name, runtime etc. We will create a recommended video list for them. It is not easy to create such kind of website but we will do our best to keep people entertained.
-Rating and comment Function: It is another most important feature of our website. People can comment here about the website and the content. This will be public. So, all the registered people will be able to show it. It will give people an idea about the quality of the website. People will also be able to send some opinion and instruction for developing our website. It will help us to expand our website a lot. We will see viewer’s opinion and it will inspire us to make our work even better. People will also be able to rate this website and it will also be public. For that reason, people who don’t want to comment they can also give their opinion here. In a word, people’s opinion is very important for a website to move forward. That’s why; we are adding this essential function here.
+**Summary**
+_Dash Function_: It is the most important function of this website. Without this function we cannot even think about our website. In this function, the viewers will see the video. There will have many kinds of videos like songs, movies, dramas, dance etc. As our website is completely an entertaining website, so our purpose is to give people entertainment. Although people's attention is held by different things, because individuals have different preferences in entertainment. This website will be designed to be easy to navigate and frequently updated in order to keep users coming back for more information. We will make more engaging them by using dynamic content, such as videos, podcasts, slideshows, etc. People will also see all the details regarding a video like video type, published date, publisher’s name, runtime etc. We will create a recommended video list for them. It is not easy to create such kind of website but we will do our best to keep people entertained.
+_Rating and comment Function_: It is another most important feature of our website. People can comment here about the website and the content. This will be public. So, all the registered people will be able to show it. It will give people an idea about the quality of the website. People will also be able to send some opinion and instruction for developing our website. It will help us to expand our website a lot. We will see viewer’s opinion and it will inspire us to make our work even better. People will also be able to rate this website and it will also be public. For that reason, people who don’t want to comment they can also give their opinion here. In a word, people’s opinion is very important for a website to move forward. That’s why; we are adding this essential function here.
 
 
 ### SIGN UP & UPLOAD VIDEO #DONE BY NUSRAT ZAHAN
