@@ -1,35 +1,35 @@
                      Contents
-1.	Introduction
+1.	**Introduction**
 •	Purpose
 •	Intended audience
 •	Intended use
 •	Product scope
 •	Risk Definition 
 
-2.	Overall Description
+2.	**Overall Description**
 •	User Classes and Characteristics 
 •	User needs
 •	Operation Environment
 •	Constraints
 •	Assumptions
 
-3.	Requirements
+3.	**Requirements**
 •	Functional requirements
 •	Non-Functional requirements
 
-4.	User story:
+4.	**User story:**
 
 
 
 
-1. Introduction:
+1. **Introduction:**
 •	Purpose: This is a proposal of development of Video Gallery. This document contains high requirements, product vision and user stories, service provider stories, phase wise development outline and expectation. This document will remain as a living document to be shared online collaboration.
 •	Intended Audience: Admin will have access to SRS. Administrators/owner, who are responsible for the maintenance and managing the system, upload contents and any kind of technical developments are done by their consent. User can view owner posts, give reviews and comment on owner posts.
 •	Intended Use:  For owners, the main purpose of using this web site is they can post details about their companies, can share offers, items etc. Its kind off free of advertisings about a company. For Viewers, they can sign up the web site for free, can login, can view the posts of owners, can search their nearby places, also can comment of posts and can give reviews.
 •	Product scope: Administrators who are responsible for the maintenance and managing the system and any kind of technical development is done by their consent. Without User Sign Up no one will be able to access the application and mess up with it. It’s basically a free of advertisement type web sites where a user can view about any companies. Owners can post details with videos about their company and company products.
 •	Risk Definition:  A user can only view the posts, but they can’t order or book or make payments through the websites. 
 
-2. Overall Description:
+2. **Overall Description:**
 User Classes and characteristics:
 Admin- Administrators who have to sign up and then can log in the web page and responsible for the maintenance and managing the system and any kind of technical development is done by their consent.
 General Users- They can register their account and log into the site. They can know about places through this web site, can add reviews and comments.
@@ -64,7 +64,7 @@ We will use MYSQL database PHP, HTML for front end and back end Development. For
     
 
 
-3. Requirement:
+3. **Requirement:**
 a. Functional Requirement:
 Admin Panel:
 	Login
