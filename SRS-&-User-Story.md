@@ -1,23 +1,23 @@
                      Contents
-1.	**Introduction**
+	**Introduction**
 •	Purpose
 •	Intended audience
 •	Intended use
 •	Product scope
 •	Risk Definition 
 
-2.	**Overall Description**
+	**Overall Description**
 •	User Classes and Characteristics 
 •	User needs
 •	Operation Environment
 •	Constraints
 •	Assumptions
 
-3.	**Requirements**
+	**Requirements**
 •	Functional requirements
 •	Non-Functional requirements
 
-4.	**User story:**
+	**User story**
 
 
 
