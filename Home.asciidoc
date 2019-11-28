@@ -1,11 +1,6 @@
 * * ++++
 
-
-Software Requirements Specification
-for
 <Video Gallery>
-Prepared by 
-Group Name: 
 
 Name: ZUBAER RAHMAN              ID: 1513292042
 Email Id: zubaerrahmanpamir@gmail.com
@@ -22,8 +17,6 @@ Email Id: afifaalamgir@northsouth.edu
                                 Course     : CSE 327
                                  
                                 Sec          : 06
-
-                                Date        : 28-10-2019
 
 
 
