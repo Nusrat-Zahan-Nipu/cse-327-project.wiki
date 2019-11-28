@@ -77,7 +77,7 @@ Performance – Our website will be available to the user 99% of the time and it
 Security - Sensitive data like password will be encrypted. We will also have an authentication system where if the user enters wrong password or unregistered email, then invalid or unregistered message will be displayed.
 
 
-### **4.User story:**
+# ### **4.User story:**
 ### VIEWERS’ #Done by AFIFA ALAMGIR
 
 We are going to create a website for video sharing. There are some important functions in our project. Two of them are dash function and rating function.
@@ -102,7 +102,7 @@ _Rating and comment Function_: It is another most important feature of our websi
 
 
 ### SIGN UP & UPLOAD VIDEO #DONE BY NUSRAT ZAHAN
-### USER STORY
+ USER STORY
 Our project is about Video gallery. Here owner and viewer both can sign up. Owner can upload and view videos, There are some important functions in our project. Two of them are registration and Video Upload.
 
 Story # 5: As a user, I want to log in and enter into the web page.
@@ -123,7 +123,7 @@ They could press like or dislike button and say how the video quality and the se
 
 
 ### OWNER ACTIVITY #DONE BY ZUBAER RAHMAN
-### USER STORY
+ USER STORY
 Our project is about Video gallery. Here owner can upload videos about their company/place. They can change, edit their posts, can replay on viewer’s comments. There are some important functions in our project.
 
 Story # 7: As a user, I want to give advertisement.
