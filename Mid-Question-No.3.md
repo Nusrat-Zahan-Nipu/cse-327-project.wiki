@@ -1,57 +1,72 @@
 # Code
 **PHP**
-<!DOCTYPE html>
+
+<!DOCTYPE HTML>
+
 <html>
-<body>
-<?php
-/**
-*
-*/
-class Math
-{
-function Constructor()
-{
-Math M = new Math();
-}
-function CheckOddPrime(int N) : boolean
-{
-int i,Flag=0;
-if(N==0|| N==1 || N==2){
-return false ;
-}
-else{
-for(i=2;i&lt;=N/2;i++){
-if(N%i==0){
-Flag=1;
-return false ;
-}
-}
-if(Flag==0) {
-return true ;
-}
-}//end of else
-return false;
-}
-function MaximumElement(int Num1 , int Num2 , int Num3) : int
-{
-if(Num1 &gt; Num2 &amp;&amp; Num1 &gt; Num3)
-return Num1;
-if(Num2 &gt; Num1 &amp;&amp; Num2 &gt; Num3)
-return Num2;
-if(Num3 &gt; Num1 &amp;&amp; Num3 &gt; Num2)
-return Num3;
-return 0;
-}
-echo(CheckOddPrime(1));
-echo(CheckOddPrime(2));
-echo(CheckOddPrime(5));
-echo(CheckOddPrime(8));
-echo(MaximumElement(3,6,2));
-echo(MaximumElement(9,1,4));
-echo(MaximumElement(3,6,8));
-}}?>
+
+	<head>
+		<title>   PHP   </title>
+
+	</head>
+
+	<body>
+	<?php
+
+
+	function CheckOddPrime(int $N) : bool
+	{
+        $Flag=0;
+	if($N==0 || $N==1 || $N==2){
+	return false ;
+	}
+	else{
+	for($i=2;$i<= $N/2;$i++){
+	if($N%$i==0){
+	$Flag=1;
+	return false ;
+	}
+	}
+	if($Flag==0) {
+	return true ;
+	}
+	}//end of else
+	return false;
+	}
+	
+	function MaximumElement(int $Num1 , int $Num2 , int $Num3) : int
+	{
+	if($Num1 > $Num2 && $Num1 > $Num3)
+	return $Num1;
+	if($Num2 > $Num1 && $Num2 > $Num3)
+	return $Num2;
+	if($Num3 > $Num1 && $Num3 > $Num2)
+	return $Num3;
+	return 0;
+	}
+
+	echo  (CheckOddPrime(5));
+
+
+
+
+	echo(MaximumElement(3,6,2));
+	echo(MaximumElement(9,1,4));
+	echo(MaximumElement(3,6,8));
+
+
+		
+
+
+
+	?>
+	
+
+
+	</body>
+
+
 </html>
-</body>
 
 
 
