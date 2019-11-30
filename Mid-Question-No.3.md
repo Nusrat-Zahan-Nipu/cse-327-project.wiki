@@ -48,23 +48,15 @@
 	echo  (CheckOddPrime(5));
 
 
-
-
 	echo(MaximumElement(3,6,2));
 	echo(MaximumElement(9,1,4));
-	echo(MaximumElement(3,6,8));
-
-
-		
+	echo(MaximumElement(3,6,8));		
 
 
 
 	?>
-	
-
 
 	</body>
-
 
 </html>
 
@@ -133,6 +125,9 @@ public class Math {
 
 <body>
 	<h1>Documentation </h1>
+
+
+
 
 
 	<p> <font size = 5 > In this  program the user will be able to know the odd prime numbers and the maximum number 
