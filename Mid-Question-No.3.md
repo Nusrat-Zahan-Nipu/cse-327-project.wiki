@@ -134,6 +134,7 @@ public class Math {
 <body>
 	<h1>Documentation </h1>
 
+
 	<p> <font size = 5 > In this  program the user will be able to know the odd prime numbers and the maximum number 
 
 from the given three numbers. </p>
