@@ -18,7 +18,7 @@
 
 }
         function Constructor() {
-		$object = new Math;
+		$Object = new Math;
 	
 	}
 
@@ -30,8 +30,8 @@
 	return false ;
 	}
 	else{
-	for($i=2;$i<= $N/2;$i++){
-	if($N%$i==0){
+	for($I=2;$I<= $N/2;$I++){
+	if($N%$I==0){
 	$Flag=1;
 	return false ;
 	}
