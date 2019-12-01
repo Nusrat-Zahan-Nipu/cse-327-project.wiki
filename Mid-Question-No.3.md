@@ -40,7 +40,6 @@
 	return true ;
 	}
 	}//end of else
-	return false;
 	}
 	
 	function MaximumElement(int $Num1 , int $Num2 , int $Num3) : int
