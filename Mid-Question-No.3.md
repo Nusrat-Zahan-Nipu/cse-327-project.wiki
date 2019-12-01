@@ -1,6 +1,7 @@
 # Code
 **PHP**
 
+
 <!DOCTYPE HTML>
 
 <html>
@@ -13,11 +14,19 @@
 	<body>
 	<?php
 
+	class Math{
+
+}
+        function Constructor() {
+		$object = new Math;
+	
+	}
+
 
 	function CheckOddPrime(int $N) : bool
 	{
         $Flag=0;
-	if($N==0 || $N==1 || $N==2){
+	if($N==0 || $N==1){
 	return false ;
 	}
 	else{
@@ -45,18 +54,23 @@
 	return 0;
 	}
 
-	echo  (CheckOddPrime(5));
+
+	echo  (CheckOddPrime(7));	echo "<br>";
+	echo  (CheckOddPrime(1));	echo "<br>";
 
 
-	echo(MaximumElement(3,6,2));
-	echo(MaximumElement(9,1,4));
-	echo(MaximumElement(3,6,8));		
+	echo(MaximumElement(3,6,2));	echo "<br>";
+	echo(MaximumElement(9,1,4));	echo "<br>";
+	echo(MaximumElement(3,6,8));	echo "<br>";
 
 
 
 	?>
+	
+
 
 	</body>
+
 
 </html>
 
