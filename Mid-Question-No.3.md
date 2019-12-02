@@ -90,7 +90,7 @@ public class Math {
 	       static boolean CheckOddPrime(int n){  
 			  int i,flag=0;      
 	    
-			  if(n==0|| n==1 || n==2){  
+			  if(n==0|| n==1){  
 			   return false ;      
 			  }
 			  else{  
