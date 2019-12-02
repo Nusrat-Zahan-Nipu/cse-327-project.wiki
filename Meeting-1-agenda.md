@@ -8,10 +8,17 @@ Decision needed
 2. Language Select: MY SQL, database PHP, HTML, CSS, JS
 3. Finding Structure: Home page, Sign up, Log in, Dashboard
 
+
+
 Actions
 Action            Allocated team member(s)  Deadline
+
 user              AA                        25/10/2019
+
 registration      NZ                        25/10/2019
+
 Video up          NZ                        25/10/2019
+
 Owner             ZR                        25/10/2019
+
 SR                AA, NZ, ZR                25/10/2019
