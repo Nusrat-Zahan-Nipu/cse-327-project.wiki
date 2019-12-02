@@ -8,5 +8,9 @@ Decision needed :
 2. Documentation : HTML format
 
 Actions :
-Action1 AA /NZ 10/12/19
-Action2 ZR / AA 10/12/19
+
+Action             Allocated team member(s) Deadline
+
+Coding Standard    AA /NZ                   10/11/19
+
+Documentation      ZR / AA                  10/11/19
