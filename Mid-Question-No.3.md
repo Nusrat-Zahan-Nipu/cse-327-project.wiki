@@ -1,7 +1,6 @@
 # Code
 **PHP**
 
-
 <!DOCTYPE HTML>
 
 <html>
