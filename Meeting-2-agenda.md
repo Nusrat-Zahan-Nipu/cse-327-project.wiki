@@ -4,7 +4,7 @@ Start time: 6:00 pm
 End Time: 6:45pm
 
 Decision needed :
-1. Coding Standard : Pascal Casing
+1. Coding Standard : Snake Casing
 2. Documentation : HTML format
 
 Actions :
