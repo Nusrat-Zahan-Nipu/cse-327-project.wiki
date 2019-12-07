@@ -13,53 +13,53 @@
 	<body>
 	<?php
 
-	class Math{
+	class math{
 
 }
-        function Constructor() {
-		$Object = new Math;
+        function constructor() {
+		$object = new math;
 	
 	}
 
 
-	function CheckOddPrime(int $N) : bool
+	function checkOddPrime(int $n) : bool
 	{
-        $Flag=0;
-	if($N==0 || $N==1){
+        $flag=0;
+	if($n==0 || $n==1){
 	return false ;
 	}
 	else{
-	for($I=2;$I<= $N/2;$I++){
-	if($N%$I==0){
-	$Flag=1;
+	for($i=2;$i<= $n/2;$i++){
+	if($n%$i==0){
+	$flag=1;
 	return false ;
 	}
 	}
-	if($Flag==0) {
+	if($flag==0) {
 	return true ;
 	}
 	}//end of else
 	}
 	
-	function MaximumElement(int $Num1 , int $Num2 , int $Num3) : int
+	function maximumElement(int $num1 , int $num2 , int $num3) : int
 	{
-	if($Num1 > $Num2 && $Num1 > $Num3)
-	return $Num1;
-	if($Num2 > $Num1 && $Num2 > $Num3)
-	return $Num2;
-	if($Num3 > $Num1 && $Num3 > $Num2)
-	return $Num3;
+	if($num1 > $num2 && $num1 > $num3)
+	return $num1;
+	if($num2 > $num1 && $num2 > $num3)
+	return $num2;
+	if($num3 > $num1 && $num3 > $num2)
+	return $num3;
 	return 0;
 	}
 
 
-	echo  (CheckOddPrime(7));	echo "<br>";
-	echo  (CheckOddPrime(1));	echo "<br>";
+	echo  (checkOddPrime(7));	echo "<br>";
+	echo  (checkOddPrime(1));	echo "<br>";
 
 
-	echo(MaximumElement(3,6,2));	echo "<br>";
-	echo(MaximumElement(9,1,4));	echo "<br>";
-	echo(MaximumElement(3,6,8));	echo "<br>";
+	echo(maximumElement(3,6,2));	echo "<br>";
+	echo(maximumElement(9,1,4));	echo "<br>";
+	echo(maximumElement(3,6,8));	echo "<br>";
 
 
 
@@ -79,14 +79,14 @@ JAVA
 import java.util.Scanner;
 
 
-public class Math {
+public class math {
 	
 	
-		   void Constructor() {
-			   Math M = new Math();
+		   void constructor() {
+			   math m = new math();
 		   }
 
-	       static boolean CheckOddPrime(int n){  
+	       static boolean checkOddPrime(int n){  
 			  int i,flag=0;      
 	    
 			  if(n==0|| n==1){  
@@ -106,25 +106,25 @@ public class Math {
 			return false;
 			} 
 	       
-			static int MaximumElement(int Num1 , int Num2 , int Num3) {
+			static int maximumElement(int num1 , int num2 , int num3) {
 				
-				if(Num1 > Num2 && Num1 > Num3)
-					return Num1;
-				if(Num2 > Num1 && Num2 > Num3)
-					return Num2;
-				if(Num3 > Num1 && Num3 > Num2)
-					return Num3;
+				if(num1 > num2 && num1 > num3)
+					return num1;
+				if(num2 > num1 && num2 > num3)
+					return num2;
+				if(num3 > num1 && num3 > num2)
+					return num3;
 				return 0;
 				   
 			}
 			 public static void main(String args[]){    
-				 System.out.println(CheckOddPrime(1));  
-				 System.out.println(CheckOddPrime(2));  
-				 System.out.println(CheckOddPrime(5));  
-				 System.out.println(CheckOddPrime(8));
-				 System.out.println(MaximumElement(3,6,2));
-				 System.out.println(MaximumElement(9,1,4));
-				 System.out.println(MaximumElement(3,6,8));
+				 System.out.println(checkOddPrime(1));  
+				 System.out.println(checkOddPrime(2));  
+				 System.out.println(checkOddPrime(5));  
+				 System.out.println(checkOddPrime(8));
+				 System.out.println(maximumElement(3,6,2));
+				 System.out.println(maximumElement(9,1,4));
+				 System.out.println(maximumElement(3,6,8));
 			}    
 			}
 
