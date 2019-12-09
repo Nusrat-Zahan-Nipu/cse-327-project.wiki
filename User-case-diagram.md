@@ -1,1 +1,1 @@
-https://cse327-co.slack.com/files/UQL3B9JLU/FQL3Y71QU/doc3.docx
+https://app.slack.com/client/TQL3B9H2Q/CQCK4T733
