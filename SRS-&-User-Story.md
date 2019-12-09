@@ -116,6 +116,45 @@ Sub-story #1: As a user, I want to see the rating of young people so that I will
 
 Sub-story #2: As a user, I want to rate this website.
 
+
+**Confirmation (Dash function)**
+
+1. Success :  Valid user refer to dash page
+
+      a. “Suggested list for  you”
+
+2. Failure : Display message
+
+      a. “Service unavailable – please try again later”
+
+      b. “Account has some problem -  refer to account renewal page”
+
+      c. “Site can not be reached”
+
+      d. “Unavailable internet connection” 
+
+
+**Confirmation(Rating function)**
+
+1. Success :  Valid user refer to comment section
+
+      a. “You can hold the top fan badge by comment here”
+
+      b. “You can hold the top fan badge by rate here”
+
+2. Failure :  Display message
+
+      a. “You have to subscribe to rate this site”
+
+      b. “You have to subscribe to comment”
+
+      c. “Service unavailable – please try again later”
+
+      d. “Site can not be reached”
+
+      e. “Unavailable internet connection” 
+
+
 **Summary**
 _Dash Function_: It is the most important function of this website. Without this function we cannot even think about our website. In this function, the viewers will see the video. There will have many kinds of videos like songs, movies, dramas, dance etc. As our website is completely an entertaining website, so our purpose is to give people entertainment. Although people's attention is held by different things, because individuals have different preferences in entertainment. This website will be designed to be easy to navigate and frequently updated in order to keep users coming back for more information. We will make more engaging them by using dynamic content, such as videos, podcasts, slideshows, etc. People will also see all the details regarding a video like video type, published date, publisher’s name, runtime etc. We will create a recommended video list for them. It is not easy to create such kind of website but we will do our best to keep people entertained.
 _Rating and comment Function_: It is another most important feature of our website. People can comment here about the website and the content. This will be public. So, all the registered people will be able to show it. It will give people an idea about the quality of the website. People will also be able to send some opinion and instruction for developing our website. It will help us to expand our website a lot. We will see viewer’s opinion and it will inspire us to make our work even better. People will also be able to rate this website and it will also be public. For that reason, people who don’t want to comment they can also give their opinion here. In a word, people’s opinion is very important for a website to move forward. That’s why; we are adding this essential function here.
