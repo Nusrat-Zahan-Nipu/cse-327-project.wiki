@@ -22,14 +22,14 @@
 	}
 
 
-	function checkOddPrime(int $n) : bool  //it is checking the odd prime number 
+	function checkOddPrime(int $n) : bool      /**it is checking the odd prime number */
 	{
         $flag=0;
 	if($n==0 || $n==1){      
 	return false ;
 	}
 	else{
-	for($i=2;$i<= $n/2;$i++){  // if the number is divided by any number except 1 and that number then it is not prime
+	for($i=2;$i<= $n/2;$i++){     /** if the number is divided by any number except 1 and that number then it is not prime*/
 	if($n%$i==0){
 	$flag=1;
 	return false ;
@@ -41,13 +41,13 @@
 	}//end of else
 	}
 	
-	function maximumElement(int $num1 , int $num2 , int $num3) : int //it is checking the maximum number
+	function maximumElement(int $num1 , int $num2 , int $num3) : int   /**it is checking the maximum number */
 	{
-	if($num1 > $num2 && $num1 > $num3)  // if num1 is greater then num2 and num3, then the output is num1
+	if($num1 > $num2 && $num1 > $num3)          /** if num1 is greater then num2 and num3, then the output is num1 */
 	return $num1;
-	if($num2 > $num1 && $num2 > $num3)  // if num2 is greater then num1 and num3, then the output is num2
+	if($num2 > $num1 && $num2 > $num3)         /** if num2 is greater then num1 and num3, then the output is num2 */
 	return $num2;
-	if($num3 > $num1 && $num3 > $num2)  // if num3 is greater then num1 and num2, then the output is num3
+	if($num3 > $num1 && $num3 > $num2)         /** if num3 is greater then num1 and num2, then the output is num3 */
 	return $num3;
 	return 0;
 	}
